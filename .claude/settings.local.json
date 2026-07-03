@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /tmp)",
+      "Bash(rm -rf \"/c/Users/11939/Desktop/FlowerAI_Team01/dist\")"
+    ]
+  }
+}
